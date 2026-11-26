@@ -1,0 +1,66 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+/* StudentCard */
+.student-card {
+  width: 260px;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.student-card h2 {
+  margin: 0 0 10px;
+  color: #1a3c6e;
+}
+
+.student-card p {
+  margin: 6px 0;
+}
+
+/* Counter */
+.counter {
+  text-align: center;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.counter--empty {
+  background-color: #f9f9f9;
+  color: #555;
+}
+
+.counter--active {
+  background-color: #e8f5e9;
+  border-color: #4caf50;
+  color: #1b5e20;
+}
+
+.counter button {
+  margin: 0 5px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1a3c6e;
+  color: white;
+  cursor: pointer;
+}
+
+.counter button:hover {
+  background-color: #27579e;
+}
+
+
+
+
+
+
